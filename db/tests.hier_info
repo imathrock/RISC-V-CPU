@@ -1,0 +1,33 @@
+|tests
+clk => leds[0]~reg0.CLK
+clk => leds[1]~reg0.CLK
+clk => leds[2]~reg0.CLK
+clk => leds[3]~reg0.CLK
+clk => leds[4]~reg0.CLK
+clk => leds[5]~reg0.CLK
+clk => leds[6]~reg0.CLK
+clk => leds[7]~reg0.CLK
+clk => leds[8]~reg0.CLK
+clk => leds[9]~reg0.CLK
+reset => leds[0]~reg0.ACLR
+reset => leds[1]~reg0.ACLR
+reset => leds[2]~reg0.ACLR
+reset => leds[3]~reg0.ACLR
+reset => leds[4]~reg0.ACLR
+reset => leds[5]~reg0.ACLR
+reset => leds[6]~reg0.ACLR
+reset => leds[7]~reg0.ACLR
+reset => leds[8]~reg0.ACLR
+reset => leds[9]~reg0.ACLR
+leds[0] <= leds[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[1] <= leds[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[2] <= leds[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[3] <= leds[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[4] <= leds[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[5] <= leds[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[6] <= leds[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[7] <= leds[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[8] <= leds[8]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+leds[9] <= leds[9]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
