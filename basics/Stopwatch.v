@@ -2,12 +2,13 @@ module top(
     input  wire        inc,
     input  wire        reset,
 	 input  wire		  startstop,
-    output wire [27:0] d
+    output wire [41:0] d
 );
-	
+
 	reg a;
-    wire [15:0] num;
-    wire [4:0]  en;
+	
+    wire [23:0] num;
+    wire [6:0]  en;
 	 
    always @(negedge startstop) begin
 		 a <= ~a;
@@ -19,8 +20,8 @@ module top(
 	
     genvar i;
     generate
-        for (i = 0; i < 4; i = i + 1) begin : gen
-            bcdcounter sw (
+        for (i = 0; i < 6; i = i + 1) begin : gen
+            bcdcounter #(.MAX((i == 3 || i == 5) ? 5 : 9)) sw (
                 .inc   (incc),
                 .reset (reset),
                 .en    (en[i]),
