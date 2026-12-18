@@ -1,0 +1,24 @@
+# Quartus project and build output (recreate with create_project.tcl)
+*.qpf
+*.qsf
+*.qws
+*.qdf
+db/
+qdb/
+incremental_db/
+output_files/
+tmp-clearbox/
+greybox_tmp/
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.pin
+*.sof
+*.pof
+*.rbf
+*.bak
+c5_pin_model_dump.txt
+demo/build/

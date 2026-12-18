@@ -1,0 +1,46 @@
+# ---- Simulation (Icarus Verilog / vvp) ----
+*.vcd
+*.fst
+*.lxt
+*.vvp
+*_sim
+sim_*
+build/
+
+# ---- RISC-V toolchain intermediates ----
+*.elf
+*.o
+*.bin
+*.dump
+*.trace
+
+# ---- Quartus build output ----
+db/
+qdb/
+incremental_db/
+output_files/
+simulation/
+tmp-clearbox/
+greybox_tmp/
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.jditmp
+*.sld
+*.pin
+*.cdf
+*.sof
+*.pof
+*.rbf
+*.qws
+*.bak
+c5_pin_model_dump.txt
+
+# ---- Logs ----
+*.log
+
+# ---- Python ----
+__pycache__/
+*.pyc
